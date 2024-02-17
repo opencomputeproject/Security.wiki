@@ -156,9 +156,15 @@ This project meets weekly on Tuesdays at 9am PT (please check the call calendar)
 :- [https://docs.google.com/document/d/1VVMUzYESZNuyT1_YJlQSdSKBy-5t1otJIyXTbXuOoX4/edit Meeting Notes]
 
 ==Recordings from Past Calls==
-OCP Security Project Call 
-:- [https://opencompute-org.zoom.us/rec/play/qt8QY81CouBAKtd59ydTkOGmiZp_vT5sRnOawwlw_VojkKGKkmXheDEraSu8f-NbT1xPxDN0O2ptqZLl.gg_OgmriVaZrTnO7?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=JwJbBDjmZq90f34XN9yn3IuBDAU33af4&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2F01ALiT8dFAmfYhKcMy-IDYFc28XLYass34Azzz8SF5i74E78Kw3LwiljDIQdvoXR._lLe63rAWVJtnjPQ%3Fpwd%3DJwJbBDjmZq90f34XN9yn3IuBDAU33af4 January 9th, 2024]
-:- [https://opencompute-org.zoom.us/rec/share/3OjQ2PNLJasCUFA4mb7_fGQcA20yHiZZOpeNq2wCff-k1Pec2h6M9mQHvzyyDb8r.nGzDMdIBBhNPIGI7?pwd=ZS5uzC4E4P9IsQpsKni8ZTDOQ2C-QbiK November 28th, 2023]
+OCP Security Project Call
+:- [https://www.youtube.com/watch?v=QqWqmLiT8SQ Feb 6, 2024]
+:- [https://www.youtube.com/watch?v=2O7SpFGLB9k Jan 30, 2024]
+:- [https://www.youtube.com/watch?v=8nVGgKYbHMg Jan 23, 2024]
+:- [https://www.youtube.com/watch?v=UfEYUby2zYo Jan 9, 2024]
+:- [https://www.youtube.com/watch?v=wpuabUu8CVE Dec 5, 2023]
+:- [https://www.youtube.com/watch?v=NfMTZ3sTsCw Nov 28, 2023]
+:- [https://www.youtube.com/watch?v=kEg7g_YFpPs Nov 14 2023]
+:- [https://www.youtube.com/watch?v=jBnc0grxKAQ Oct 31, 2023]
 :- [https://www.youtube.com/watch?v=kJss3CnI9_8 September 12, 2023]
 :- [https://www.youtube.com/watch?v=oUQNfP7NfRY August 29, 2023]
 :- [https://www.youtube.com/watch?v=fv05QtP0UhM August 22, 2023]
