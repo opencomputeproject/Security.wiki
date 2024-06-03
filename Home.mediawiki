@@ -156,7 +156,18 @@ This project meets weekly on Tuesdays at 9am PT (please check the call calendar)
 :- [https://docs.google.com/document/d/1VVMUzYESZNuyT1_YJlQSdSKBy-5t1otJIyXTbXuOoX4/edit Meeting Notes]
 
 ==Recordings from Past Calls==
-OCP Security Project Call
+
+===OCP Security Project Call===
+
+:- [https://www.youtube.com/watch?v=zca3Pt68qR4 May 28, 2024]
+:- [https://www.youtube.com/watch?v=PuMh92MhlPc May 07, 2024]
+:- [https://www.youtube.com/watch?v=NDbCt5AFtIs Apr 16, 2024]
+:- [https://www.youtube.com/watch?v=kDMgpdH7aiE Mar 26, 2024]
+:- [https://www.youtube.com/watch?v=UaIARZt-I4c Mar 19, 2024]
+:- [https://www.youtube.com/watch?v=0Mmzyi30-90 Mar 12, 2024]
+:- [https://www.youtube.com/watch?v=LBBQMACuSms Mar 05, 2024]
+:- [https://www.youtube.com/watch?v=rpe4bCVPQ8A Feb 27, 2024]
+:- [https://www.youtube.com/watch?v=fXtpOxY1Xok Feb 20, 2024]
 :- [https://www.youtube.com/watch?v=QqWqmLiT8SQ Feb 6, 2024]
 :- [https://www.youtube.com/watch?v=2O7SpFGLB9k Jan 30, 2024]
 :- [https://www.youtube.com/watch?v=8nVGgKYbHMg Jan 23, 2024]
