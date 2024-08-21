@@ -160,6 +160,8 @@ This project meets weekly on Tuesdays at 9am PT (please check the call calendar)
 ==Recordings from Past Calls==
 
 ===OCP Security Project Call===
+:- [https://www.youtube.com/watch?v=BUjch21B3Z0 Aug 20, 2024]
+:- [https://www.youtube.com/watch?v=KCNHuPLba7k Aug 13, 2024]
 :- [https://www.youtube.com/watch?v=86Zx5620La4 Jul 09, 2024]
 :- [https://www.youtube.com/watch?v=4XDokllIj7E Jul 02, 2024]
 :- [https://www.youtube.com/watch?v=UDfHymhmLLE Jun 11, 2024]
