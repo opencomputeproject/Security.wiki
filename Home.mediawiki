@@ -121,6 +121,14 @@ Reference
 
 :- [https://drive.google.com/file/d/1LKrkPOc2qL2KagRUN0hQDZ_akECcBUWL/view?usp=sharing Homomorphic encryption] Presented 2024-06-05 by Dave Archer
 
+:- [https://drive.google.com/file/d/1uBm6r9Y9sRYTnUoS5DXai53dKtt_k0wm/view?usp=sharing SPDM between Host and PRoT] Presented 2024-08-27 by Jayant Mangalampalli
+
+:- [https://drive.google.com/file/d/107IvsdI98tBxlmk4T3X48y0Pda1A-hBn/view?usp=sharing Call for Participation: IEEE P2883.2 Virtualized and Cloud Storage Sanitization] Presented 2024-08-27 by Paul Suhler
+
+:- [https://drive.google.com/file/d/1EAgXbGuse2w3fx9bODR9DZjomhlfok2T/view?usp=sharing Drive Sanitization Reporting] Presented 2024-08-27 by Brett Henning
+
+:- [https://drive.google.com/file/d/1JfdZmPyku4eEbO3_o-kFZuI4n8UiwiqU/view?usp=drive_link OCP SAFE is a Game Changer] Presented 2024-09-17 by Roy Albert, Ilja van Sprundel
+
 ==Approved Publications==
 
 ::- [https://www.opencompute.org/documents/common-security-threats-notes-1-pdf Common Security Threats v1.0 White Paper]
@@ -160,6 +168,11 @@ This project meets weekly on Tuesdays at 9am PT (please check the call calendar)
 ==Recordings from Past Calls==
 
 ===OCP Security Project Call===
+:- [https://www.youtube.com/watch?v=OuzpadOTAsU Sep 24, 2024]
+:- [https://www.youtube.com/watch?v=Z--2JXMTVJY Sep 17, 2024]
+:- [https://www.youtube.com/watch?v=Ffucv1zSxbM Sep 10, 2024]
+:- [https://www.youtube.com/watch?v=9R8qeJUNO_o Sep 03, 2024]
+:- [https://www.youtube.com/watch?v=_oE-BNhOMGg Aug 27, 2024]
 :- [https://www.youtube.com/watch?v=BUjch21B3Z0 Aug 20, 2024]
 :- [https://www.youtube.com/watch?v=KCNHuPLba7k Aug 13, 2024]
 :- [https://www.youtube.com/watch?v=86Zx5620La4 Jul 09, 2024]
