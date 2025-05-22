@@ -26,6 +26,8 @@ Works in Progress
 
 :::- [https://docs.google.com/document/d/1DQGXpOEliExRPil4ozr8A50nibJpGAvAH1PW0uZRZrA/edit Attestation: Use Cases]
 
+::- [https://docs.google.com/document/d/1wA0hbJdtCpcQ1NvsVsYr2IeCkwQbgC7e/edit Attestation of System Components v1.1 - Requirements and Recommendations]
+
 ::- [https://docs.google.com/document/d/1Se1Dd-raIZhl_xV3MnECeuu_I0nF-keg4kqXyK4k4Wc/edit Secure Boot]
 
 ::- [https://docs.google.com/document/d/1Ge_w9i5A6YKG-7nlTp--JhZf6By7I9oB3oW_2_i7JbE/edit Recovery]
@@ -129,6 +131,16 @@ Reference
 
 :- [https://drive.google.com/file/d/1JfdZmPyku4eEbO3_o-kFZuI4n8UiwiqU/view?usp=drive_link OCP SAFE is a Game Changer] Presented 2024-09-17 by Roy Albert, Ilja van Sprundel
 
+:- [https://drive.google.com/file/d/1VwsqMUpD41vzAVgalnGP6wDHsY6d_ZLX/view?usp=sharing Endorsement Distribution API and PoC] Presented 2024-10-08 by Paul Howard
+
+:- [https://drive.google.com/file/d/1YwcVNf3fEQy9FrEnmx-WX09_UJ07lykr/view?usp=sharing TCG DICE Concise Evidence Binding for SPDM] Presented 2024-10-22 by Fabrizio Damato
+
+:- [https://drive.google.com/file/d/17VNidx-w1FcjGoJpbL6OjtosFAaqx-Q2/view?usp=sharing SPDM Support for EAT] Presented 2024-10-22 by Steven Bellock
+
+:- [https://drive.google.com/file/d/1U9tT8yPsoLDClUdENDoR2wGskvCXD6Au/view?usp=drive_link OCP L.O.C.K.] Presented 2025-01-07 by Jeff Andersen
+
+:- [https://drive.google.com/file/d/1cC-NTqHXVYz92UQkLTelJ68N-lckMPMX/view?usp=sharing EU CRA Introduction] Presented 2025-04-01 by Jeremy O'Donoghue
+
 ==Approved Publications==
 
 ::- [https://www.opencompute.org/documents/common-security-threats-notes-1-pdf Common Security Threats v1.0 White Paper]
@@ -165,9 +177,30 @@ This project meets weekly on Tuesdays at 9am PT (please check the call calendar)
 :- [https://opencompute-org.zoom.us/j/85292919316?pwd=RGk1WkgxTlRVUEU5RWxsN2RJUWFMUT09 Call Link]
 :- [https://docs.google.com/document/d/1VVMUzYESZNuyT1_YJlQSdSKBy-5t1otJIyXTbXuOoX4/edit Meeting Notes]
 
+==Regular OCP S.A.F.E. Calls==
+
+The OCP S.A.F.E. project meets on the first Thursday of the month at 9am Pacific, starting June 5th 2025. [https://opencompute-org.zoom.us/j/87290765747?pwd=4D8HzxI22ql6v5QT547ke8HMal41aK.1 Call Link].
+
 ==Recordings from Past Calls==
 
 ===OCP Security Project Call===
+
+:- [https://www.youtube.com/watch?v=QBsddnBttSI May 20, 2025]
+:- [https://www.youtube.com/watch?v=kfNJtbKSVFs May 13, 2025]
+:- [https://www.youtube.com/watch?v=IOFM83AMlBg May 06, 2025]
+:- [https://www.youtube.com/watch?v=aLKHZ5vydco Mar 25, 2025]
+:- [https://www.youtube.com/watch?v=yaF-fJEYxhc Mar 04, 2025]
+:- [https://www.youtube.com/watch?v=Gc1HzLkAS2w Feb 11, 2025]
+:- [https://www.youtube.com/watch?v=yVylbhGe-_E Feb 04, 2025]
+:- [https://www.youtube.com/watch?v=OEpy0Q2ek8M Jan 28, 2025]
+:- [https://www.youtube.com/watch?v=RhbuEKre9sM Jan 07, 2025]
+:- [https://www.youtube.com/watch?v=jrHExDmKX4M Dec 17, 2024]
+:- [https://www.youtube.com/watch?v=WmNMeDJIX8Y Dec 03, 2024]
+:- [https://www.youtube.com/watch?v=zrB8O7g7vPI Nov 26, 2024]
+:- [https://www.youtube.com/watch?v=H3cV2T5Z0rY Nov 19, 2024]
+:- [https://www.youtube.com/watch?v=LUNZVJCWUqo Nov 05, 2024]
+:- [https://www.youtube.com/watch?v=oWJ5mN_VDek Oct 22, 2024]
+:- [https://www.youtube.com/watch?v=kgDSG0zfQ5o Oct 08, 2024]
 :- [https://www.youtube.com/watch?v=OuzpadOTAsU Sep 24, 2024]
 :- [https://www.youtube.com/watch?v=Z--2JXMTVJY Sep 17, 2024]
 :- [https://www.youtube.com/watch?v=Ffucv1zSxbM Sep 10, 2024]
